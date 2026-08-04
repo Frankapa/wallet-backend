@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Test the code through Postman
 
 Running the Project
@@ -37,3 +38,6 @@ Authentication
 Protected routes require a JWT.
 You will see a token when you login, that is the authentication code before you can check wallet.
 
+=======
+# wallet_backend
+>>>>>>> 8b6a76bea75c637861abcc0daf58089632143728
